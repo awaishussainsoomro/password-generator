@@ -1,6 +1,6 @@
 # Random Password Generator
 
-A clean, browser-based random password generator. Click a button to instantly generate two strong, random 12-character passwords | then copy either one to your clipboard with a single click.
+A clean, browser-based random password generator. Click a button to instantly generate two strong, random 12-character passwords, then copy either one to your clipboard with a single click.
 
 ## Features
 
