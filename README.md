@@ -15,21 +15,17 @@ A clean, browser-based random password generator. Click a button to instantly ge
 - CSS3
 - JavaScript (Vanilla)
 
-## Demo
-
-🔗 [Live Demo](https://awaishussainsoomro.github.io/passwordGenerator/)
-
 ## Getting Started
 
 No build tools or installation needed | this is a static frontend project.
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/awaishussainsoomro/passwordGenerator.git
+   git clone https://github.com/awaishussainsoomro/password-generator.git
    ```
 2. Navigate into the project folder
    ```bash
-   cd passwordGenerator
+   cd password-generator
    ```
 3. Open `index.html` in your browser
    - Double-click the file, or
